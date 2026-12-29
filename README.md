@@ -1,16 +1,19 @@
-## Hi there 👋
+# Piyush Mishra
 
-<!--
-**robincodes08/robincodes08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer — Agentic AI, RAG & LLM Evaluation**
 
-Here are some ideas to get you started:
+I build AI systems that survive production: Claude/MCP agent workflows, retrieval pipelines, and the evaluation harnesses that keep them honest.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software Engineer (GenAI) with 3.5 years of experience, currently building agentic workflows for post-purchase eCare services across 7+ LATAM countries — 10+ microservices, Node.js/TypeScript BFF, Claude API + MCP tools, QA agents that save ~half a day per release.
+- Previously built production GenAI/RAG (ingestion, embeddings, vector search, evals, monitoring) serving 50K+ users.
+- Stack: Python · TypeScript/Node.js · Claude API · MCP · RAG · LLM evaluation · AWS · Kafka · Docker/Kubernetes · React Native
+
+## Selected work
+
+- **[agent-evals-harness](https://github.com/robincodes08/agent-evals-harness)** — Evaluation harness for AI agents: 60-case golden set, deterministic checks, LLM-as-judge, adversarial cases, CI regression gate.
+- **[mcp-tool-gateway](https://github.com/robincodes08/mcp-tool-gateway)** — Policy, approval and audit layer for MCP tool calls: allowlists, argument validation, human approval for sensitive tools, rate limits, hash-chained audit log.
+
+## Elsewhere
+
+- LinkedIn: [linkedin.com/in/piyushhpandit](https://www.linkedin.com/in/piyushhpandit)
+- Email: mpiyush243@gmail.com
