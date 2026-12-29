@@ -11,6 +11,7 @@ I build AI systems that survive production: Claude/MCP agent workflows, retrieva
 ## Selected work
 
 - **[agent-evals-harness](https://github.com/robincodes08/agent-evals-harness)** — Evaluation harness for AI agents: 60-case golden set, deterministic checks, LLM-as-judge, adversarial cases, CI regression gate.
+- **[rag-reference](https://github.com/robincodes08/rag-reference)** — Production RAG reference: hybrid BM25+vector retrieval, reranking, citation verification, abstention when evidence is weak, eval gates.
 - **[mcp-tool-gateway](https://github.com/robincodes08/mcp-tool-gateway)** — Policy, approval and audit layer for MCP tool calls: allowlists, argument validation, human approval for sensitive tools, rate limits, hash-chained audit log.
 
 ## Elsewhere
